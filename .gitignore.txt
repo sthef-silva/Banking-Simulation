@@ -1,0 +1,12 @@
+# Build artifacts
+bin/
+*.class
+
+# IDE miscellany
+.vscode/
+.idea/
+*.iml
+
+# OS cruft
+.DS_Store
+Thumbs.db
